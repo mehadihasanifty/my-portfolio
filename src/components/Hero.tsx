@@ -153,44 +153,73 @@ export default function Hero() {
             </div>
 
             {/* Floating tech badges */}
-           <span className="animate-float absolute -left-6 top-8 rounded-full border border-indigo-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-indigo-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-indigo-400">
-              ⚛ React
-            </span>
+           {/* Floating tech badges */}
+{/* 1. React */}
+<span className="animate-float group absolute -left-3 top-6 z-10 flex items-center gap-2 rounded-full border border-cyan-500/30 bg-white/85 px-3.5 py-2 text-xs font-semibold text-slate-800 shadow-lg shadow-cyan-500/15 backdrop-blur-md transition-transform duration-300 hover:scale-105 sm:-left-6 sm:px-4 sm:text-sm dark:border-cyan-400/30 dark:bg-slate-900/85 dark:text-slate-100">
+  <svg className="h-4 w-4 text-cyan-500 transition-transform duration-500 group-hover:rotate-90" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+    <circle cx="12" cy="12" r="2" fill="currentColor" />
+    <ellipse cx="12" cy="12" rx="10" ry="4" />
+    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
+    <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" />
+  </svg>
+  React
+</span>
 
-            <span
-              className="animate-float absolute -right-6 top-12 rounded-full border border-fuchsia-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-fuchsia-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-fuchsia-400"
-              style={{ animationDelay: "0.6s" }}
-            >
-              ▲ Next.js
-            </span>
+{/* 2. Next.js */}
+<span
+  className="animate-float group absolute -right-3 top-10 z-10 flex items-center gap-2 rounded-full border border-slate-400/40 bg-white/85 px-3.5 py-2 text-xs font-semibold text-slate-900 shadow-lg shadow-slate-500/15 backdrop-blur-md transition-transform duration-300 hover:scale-105 sm:-right-6 sm:px-4 sm:text-sm dark:border-white/20 dark:bg-slate-900/85 dark:text-white"
+  style={{ animationDelay: "0.6s" }}
+>
+  <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.8 14.8L9.6 8.8v6.4H8.2V7.2h1.5l6.1 7.9V7.2h1.4v9.6h-1.4z" />
+  </svg>
+  Next.js
+</span>
 
-            <span
-              className="animate-float absolute -left-8 top-1/2 -translate-y-1/2 rounded-full border border-sky-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-sky-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-sky-400"
-              style={{ animationDelay: "1.2s" }}
-            >
-              🔷 TypeScript
-            </span>
+{/* 3. TypeScript */}
+<span
+  className="animate-float group absolute -left-4 top-[46%] z-10 flex items-center gap-2 rounded-full border border-blue-500/30 bg-white/85 px-3.5 py-2 text-xs font-semibold text-slate-800 shadow-lg shadow-blue-500/15 backdrop-blur-md transition-transform duration-300 hover:scale-105 sm:-left-8 sm:px-4 sm:text-sm dark:border-blue-400/30 dark:bg-slate-900/85 dark:text-slate-100"
+  style={{ animationDelay: "1.2s" }}
+>
+  <span className="flex h-4 w-4 items-center justify-center rounded bg-blue-600 text-[9px] font-extrabold tracking-tighter text-white">
+    TS
+  </span>
+  TypeScript
+</span>
 
-            <span
-              className="animate-float absolute -right-8 top-1/2 -translate-y-1/2 rounded-full border border-emerald-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-emerald-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-emerald-400"
-              style={{ animationDelay: "1.8s" }}
-            >
-              🟢 Node.js
-            </span>
+{/* 4. Node.js */}
+<span
+  className="animate-float group absolute -right-4 top-[48%] z-10 flex items-center gap-2 rounded-full border border-emerald-500/30 bg-white/85 px-3.5 py-2 text-xs font-semibold text-slate-800 shadow-lg shadow-emerald-500/15 backdrop-blur-md transition-transform duration-300 hover:scale-105 sm:-right-8 sm:px-4 sm:text-sm dark:border-emerald-400/30 dark:bg-slate-900/85 dark:text-slate-100"
+  style={{ animationDelay: "1.8s" }}
+>
+  <svg className="h-4 w-4 text-emerald-500" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12 2 3 7v10l9 5 9-5V7l-9-5zm0 2.3 6.8 3.8v7.8L12 19.7l-6.8-3.8V8.1L12 4.3z" />
+    <circle cx="12" cy="12" r="2.5" />
+  </svg>
+  Node.js
+</span>
 
-            <span
-              className="animate-float absolute -left-6 bottom-12 rounded-full border border-amber-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-amber-600 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-amber-400"
-              style={{ animationDelay: "2.4s" }}
-            >
-              ⚡ Express.js
-            </span>
+{/* 5. Express.js */}
+<span
+  className="animate-float group absolute -left-3 bottom-10 z-10 flex items-center gap-2 rounded-full border border-amber-500/30 bg-white/85 px-3.5 py-2 text-xs font-semibold text-slate-800 shadow-lg shadow-amber-500/15 backdrop-blur-md transition-transform duration-300 hover:scale-105 sm:-left-6 sm:px-4 sm:text-sm dark:border-amber-400/30 dark:bg-slate-900/85 dark:text-slate-100"
+  style={{ animationDelay: "2.4s" }}
+>
+  <span className="flex h-4 w-4 items-center justify-center rounded-full bg-amber-500/20 text-[10px] font-bold text-amber-600 dark:text-amber-400">
+    ex
+  </span>
+  Express.js
+</span>
 
-            <span
-              className="animate-float absolute -right-6 bottom-10 rounded-full border border-green-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-green-600 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-green-400"
-              style={{ animationDelay: "3s" }}
-            >
-              🍃 MongoDB
-            </span>
+{/* 6. MongoDB */}
+<span
+  className="animate-float group absolute -right-3 bottom-8 z-10 flex items-center gap-2 rounded-full border border-green-500/30 bg-white/85 px-3.5 py-2 text-xs font-semibold text-slate-800 shadow-lg shadow-green-500/15 backdrop-blur-md transition-transform duration-300 hover:scale-105 sm:-right-6 sm:px-4 sm:text-sm dark:border-green-400/30 dark:bg-slate-900/85 dark:text-slate-100"
+  style={{ animationDelay: "3s" }}
+>
+  <svg className="h-4 w-4 text-green-500" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M12 2C9.5 6.2 7 9.4 7 13.2c0 3.3 2.1 5.8 4.5 6.6V22h1v-2.2c2.4-.8 4.5-3.3 4.5-6.6C17 9.4 14.5 6.2 12 2zm0 15.8V6.5c1.6 2.5 2.8 4.7 2.8 6.8 0 2.2-1.2 3.9-2.8 4.5z" />
+  </svg>
+  MongoDB
+</span>
           </div>
         </Reveal>
       </div>
