@@ -153,15 +153,17 @@ export default function Hero() {
             </div>
 
             {/* Floating tech badges */}
-            <span className="animate-float absolute -left-6 top-8 rounded-full border border-indigo-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-indigo-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-indigo-400">
+           <span className="animate-float absolute -left-6 top-8 rounded-full border border-indigo-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-indigo-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-indigo-400">
               ⚛ React
             </span>
+
             <span
-              className="animate-float absolute -right-4 bottom-20 rounded-full border border-fuchsia-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-fuchsia-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-fuchsia-400"
-              style={{ animationDelay: "1.2s" }}
+              className="animate-float absolute -right-6 top-12 rounded-full border border-fuchsia-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-fuchsia-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-fuchsia-400"
+              style={{ animationDelay: "0.6s" }}
             >
-              🖥 Next.js
+              ▲ Next.js
             </span>
+
             <span
               className="animate-float absolute -left-8 top-1/2 -translate-y-1/2 rounded-full border border-sky-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-sky-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-sky-400"
               style={{ animationDelay: "1.2s" }}
