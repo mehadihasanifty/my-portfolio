@@ -152,18 +152,21 @@ export default function Hero() {
               />
             </div>
 
-            {/* Floating tech badges */}
+            {/* Floating tech badges — Flagship Master HUD Edition */}
 {[
   {
     name: "React",
-    position: "-left-4 top-6 sm:-left-8",
+    role: "UI Library",
+    position: "-left-4 top-5 sm:-left-10",
     delay: "0s",
-    borderGlow: "from-cyan-400/50 via-sky-500/20 to-transparent",
-    shadowGlow: "shadow-cyan-500/15 hover:shadow-cyan-500/30",
-    dotColor: "bg-cyan-400",
+    aura: "from-cyan-400/25 to-sky-500/5",
+    borderHover: "hover:border-cyan-400/60",
+    shadowGlow: "shadow-cyan-500/15 hover:shadow-cyan-500/35",
+    iconBg: "bg-cyan-500/10 text-cyan-500 dark:bg-cyan-400/15 dark:text-cyan-400",
+    pingColor: "bg-cyan-400",
     icon: (
-      <svg className="h-4 w-4 text-cyan-500 transition-transform duration-700 group-hover:rotate-180 dark:text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-        <circle cx="12" cy="12" r="2" fill="currentColor" />
+      <svg className="h-4 w-4 transition-transform duration-700 group-hover:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9">
+        <circle cx="12" cy="12" r="2.2" fill="currentColor" />
         <ellipse cx="12" cy="12" rx="10" ry="4" />
         <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)" />
         <ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)" />
@@ -172,67 +175,91 @@ export default function Hero() {
   },
   {
     name: "Next.js",
-    position: "-right-4 top-10 sm:-right-8",
+    role: "App Router",
+    position: "-right-4 top-9 sm:-right-10",
     delay: "0.7s",
-    borderGlow: "from-slate-400/50 via-indigo-400/20 to-transparent dark:from-white/40",
-    shadowGlow: "shadow-indigo-500/15 hover:shadow-indigo-500/30",
-    dotColor: "bg-slate-900 dark:bg-white",
+    aura: "from-indigo-400/25 to-fuchsia-500/5",
+    borderHover: "hover:border-indigo-400/60 dark:hover:border-white/50",
+    shadowGlow: "shadow-indigo-500/15 hover:shadow-indigo-500/35",
+    iconBg: "bg-slate-900/10 text-slate-900 dark:bg-white/15 dark:text-white",
+    pingColor: "bg-indigo-400 dark:bg-white",
     icon: (
-      <svg className="h-4 w-4 text-slate-900 dark:text-white" viewBox="0 0 24 24" fill="currentColor">
+      <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
         <path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.8 14.8L9.6 8.8v6.4H8.2V7.2h1.5l6.1 7.9V7.2h1.4v9.6h-1.4z" />
       </svg>
     ),
   },
   {
     name: "TypeScript",
-    position: "-left-5 top-[44%] sm:-left-10",
+    role: "Type Safe",
+    position: "-left-5 top-[43%] sm:-left-12",
     delay: "1.4s",
-    borderGlow: "from-blue-500/50 via-indigo-500/20 to-transparent",
-    shadowGlow: "shadow-blue-500/15 hover:shadow-blue-500/30",
-    dotColor: "bg-blue-500",
+    aura: "from-blue-500/25 to-indigo-500/5",
+    borderHover: "hover:border-blue-400/60",
+    shadowGlow: "shadow-blue-500/15 hover:shadow-blue-500/35",
+    iconBg: "bg-blue-500/15 text-blue-600 dark:bg-blue-400/15 dark:text-blue-400",
+    pingColor: "bg-blue-500",
     icon: (
-      <span className="flex h-4 w-4 items-center justify-center rounded-[4px] bg-linear-to-br from-blue-500 to-blue-700 text-[9px] font-extrabold tracking-tighter text-white shadow-xs">
-        TS
-      </span>
+      <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+        <rect x="2" y="2" width="20" height="20" rx="4" />
+        <path
+          d="M7.5 10.5H12.5M10 10.5V17M14.2 15.8C14.7 16.4 15.5 16.8 16.4 16.8C17.5 16.8 18.2 16.2 18.2 15.3C18.2 14.4 17.5 14 16.2 13.6C15 13.2 14.3 12.7 14.3 11.7C14.3 10.7 15.1 10 16.3 10C17.1 10 17.8 10.3 18.2 10.8"
+          stroke="white"
+          strokeWidth="1.7"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          fill="none"
+        />
+      </svg>
     ),
   },
   {
     name: "Node.js",
-    position: "-right-5 top-[47%] sm:-right-10",
+    role: "Runtime",
+    position: "-right-5 top-[46%] sm:-right-12",
     delay: "2.1s",
-    borderGlow: "from-emerald-500/50 via-teal-500/20 to-transparent",
-    shadowGlow: "shadow-emerald-500/15 hover:shadow-emerald-500/30",
-    dotColor: "bg-emerald-500",
+    aura: "from-emerald-500/25 to-teal-500/5",
+    borderHover: "hover:border-emerald-400/60",
+    shadowGlow: "shadow-emerald-500/15 hover:shadow-emerald-500/35",
+    iconBg: "bg-emerald-500/15 text-emerald-600 dark:bg-emerald-400/15 dark:text-emerald-400",
+    pingColor: "bg-emerald-500",
     icon: (
-      <svg className="h-4 w-4 text-emerald-600 dark:text-emerald-400" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2 3 7v10l9 5 9-5V7l-9-5zm0 2.3 6.8 3.8v7.8L12 19.7l-6.8-3.8V8.1L12 4.3z" />
-        <circle cx="12" cy="12" r="2.5" />
+      <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 1.8 3 7v10l9 5.2 9-5.2V7l-9-5.2zm0 2.3 7 4v7.8l-7 4-7-4V8.1l7-4z" />
+        <path d="M12 8.2 8.5 10.2v3.6L12 15.8l3.5-2v-3.6L12 8.2z" />
       </svg>
     ),
   },
   {
     name: "Express.js",
-    position: "-left-4 bottom-10 sm:-left-8",
+    role: "REST API",
+    position: "-left-4 bottom-8 sm:-left-10",
     delay: "2.8s",
-    borderGlow: "from-amber-500/50 via-orange-500/20 to-transparent",
-    shadowGlow: "shadow-amber-500/15 hover:shadow-amber-500/30",
-    dotColor: "bg-amber-500",
+    aura: "from-amber-500/25 to-orange-500/5",
+    borderHover: "hover:border-amber-400/60",
+    shadowGlow: "shadow-amber-500/15 hover:shadow-amber-500/35",
+    iconBg: "bg-amber-500/15 text-amber-600 dark:bg-amber-400/15 dark:text-amber-400",
+    pingColor: "bg-amber-500",
     icon: (
-      <span className="flex h-4 w-4 items-center justify-center rounded-full border border-amber-500/40 bg-amber-500/15 text-[9px] font-extrabold text-amber-600 dark:text-amber-400">
-        ex
-      </span>
+      <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M4 14h7a3.5 3.5 0 1 0-3.5-3.5v4A3.5 3.5 0 0 0 11 18h1" />
+        <path d="m15 11 5 7M20 11l-5 7" />
+      </svg>
     ),
   },
   {
     name: "MongoDB",
-    position: "-right-4 bottom-8 sm:-right-8",
+    role: "Database",
+    position: "-right-4 bottom-6 sm:-right-10",
     delay: "3.5s",
-    borderGlow: "from-green-500/50 via-emerald-500/20 to-transparent",
-    shadowGlow: "shadow-green-500/15 hover:shadow-green-500/30",
-    dotColor: "bg-green-500",
+    aura: "from-green-500/25 to-emerald-500/5",
+    borderHover: "hover:border-green-400/60",
+    shadowGlow: "shadow-green-500/15 hover:shadow-green-500/35",
+    iconBg: "bg-green-500/15 text-green-600 dark:bg-green-400/15 dark:text-green-400",
+    pingColor: "bg-green-500",
     icon: (
-      <svg className="h-4 w-4 text-green-600 dark:text-green-400" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M12 2C9.5 6.2 7 9.4 7 13.2c0 3.3 2.1 5.8 4.5 6.6V22h1v-2.2c2.4-.8 4.5-3.3 4.5-6.6C17 9.4 14.5 6.2 12 2zm0 15.8V6.5c1.6 2.5 2.8 4.7 2.8 6.8 0 2.2-1.2 3.9-2.8 4.5z" />
+      <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C9.4 6.2 6.8 9.5 6.8 13.3c0 3.3 2.1 5.9 4.6 6.7V22h1.2v-2c2.5-.8 4.6-3.4 4.6-6.7C17.2 9.5 14.6 6.2 12 2zm.1 16V6.4c1.6 2.5 2.9 4.8 2.9 6.9 0 2.3-1.2 4-2.9 4.7z" />
       </svg>
     ),
   },
@@ -240,17 +267,48 @@ export default function Hero() {
   <div
     key={tech.name}
     style={{ animationDelay: tech.delay }}
-    className={`animate-float group absolute ${tech.position} z-10 rounded-full bg-linear-to-br ${tech.borderGlow} p-[1px] shadow-xl ${tech.shadowGlow} transition-all duration-300 hover:-translate-y-1 hover:scale-105`}
+    className={`animate-float group absolute ${tech.position} z-10 cursor-default select-none`}
   >
-    <div className="flex items-center gap-2 rounded-full bg-white/90 px-3.5 py-2 text-xs font-semibold tracking-tight text-slate-800 ring-1 ring-inset ring-white/60 backdrop-blur-xl sm:px-4 sm:py-2 sm:text-sm dark:bg-slate-950/85 dark:text-slate-100 dark:ring-white/10">
-      <span className="flex h-5 w-5 items-center justify-center rounded-full bg-slate-100/80 dark:bg-slate-800/80">
+    {/* Ambient brand aura behind card */}
+    <div
+      className={`pointer-events-none absolute -inset-1 rounded-2xl bg-linear-to-r ${tech.aura} opacity-60 blur-md transition-opacity duration-300 group-hover:opacity-100`}
+      aria-hidden="true"
+    />
+
+    {/* Glass HUD Pill */}
+    <div
+      className={`relative flex items-center gap-2.5 overflow-hidden rounded-2xl border border-slate-200/80 bg-white/85 px-3 py-2 shadow-xl ${tech.shadowGlow} ring-1 ring-inset ring-white/70 backdrop-blur-xl transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-105 ${tech.borderHover} sm:px-3.5 sm:py-2.5 dark:border-slate-700/70 dark:bg-slate-900/85 dark:ring-white/10`}
+    >
+      {/* Top specular crystal highlight */}
+      <span
+        className="pointer-events-none absolute inset-x-3 top-0 h-px bg-linear-to-r from-transparent via-white to-transparent opacity-80 dark:via-white/30"
+        aria-hidden="true"
+      />
+
+      {/* Icon container */}
+      <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-xl ${tech.iconBg} transition-transform duration-300 group-hover:scale-110 sm:h-8 sm:w-8`}>
         {tech.icon}
       </span>
-      <span>{tech.name}</span>
-      <span className={`h-1.5 w-1.5 rounded-full ${tech.dotColor} opacity-75 transition-opacity group-hover:opacity-100`} />
+
+      {/* Title + Architectural Role */}
+      <div className="flex flex-col leading-none">
+        <span className="text-xs font-bold tracking-tight text-slate-900 sm:text-sm dark:text-white">
+          {tech.name}
+        </span>
+        <span className="mt-0.5 text-[9px] font-medium tracking-wider text-slate-500 uppercase sm:text-[10px] dark:text-slate-400">
+          {tech.role}
+        </span>
+      </div>
+
+      {/* Live Radar Pulse Indicator */}
+      <span className="relative ml-0.5 flex h-2 w-2 shrink-0">
+        <span className={`absolute inline-flex h-full w-full animate-ping rounded-full ${tech.pingColor} opacity-60`} />
+        <span className={`relative inline-flex h-2 w-2 rounded-full ${tech.pingColor}`} />
+      </span>
     </div>
   </div>
 ))}
+        
           </div>
         </Reveal>
       </div>
