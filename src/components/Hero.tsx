@@ -162,6 +162,33 @@ export default function Hero() {
             >
               🖥 Next.js
             </span>
+            <span
+              className="animate-float absolute -left-8 top-1/2 -translate-y-1/2 rounded-full border border-sky-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-sky-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-sky-400"
+              style={{ animationDelay: "1.2s" }}
+            >
+              🔷 TypeScript
+            </span>
+
+            <span
+              className="animate-float absolute -right-8 top-1/2 -translate-y-1/2 rounded-full border border-emerald-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-emerald-500 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-emerald-400"
+              style={{ animationDelay: "1.8s" }}
+            >
+              🟢 Node.js
+            </span>
+
+            <span
+              className="animate-float absolute -left-6 bottom-12 rounded-full border border-amber-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-amber-600 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-amber-400"
+              style={{ animationDelay: "2.4s" }}
+            >
+              ⚡ Express.js
+            </span>
+
+            <span
+              className="animate-float absolute -right-6 bottom-10 rounded-full border border-green-500/40 bg-white/90 px-4 py-2 text-sm font-semibold text-green-600 shadow-lg backdrop-blur-sm dark:bg-slate-900/90 dark:text-green-400"
+              style={{ animationDelay: "3s" }}
+            >
+              🍃 MongoDB
+            </span>
           </div>
         </Reveal>
       </div>
